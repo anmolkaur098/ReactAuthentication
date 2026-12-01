@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { useAuthStore } from "./useAuthStore";
 import { useNavigate, Link } from "react-router-dom";
-// import { IoCaretBackCircleSharp } from "react-icons/io5";
 import { toast } from "react-toastify";
 
 export function SignIn() {
